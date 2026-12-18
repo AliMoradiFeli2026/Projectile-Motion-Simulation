@@ -1,0 +1,22 @@
+# Projectile Motion Simulation Using MATLAB
+
+## Overview
+A MATLAB-based project for simulating projectile motion under different initial conditions and physical effects.
+
+## Features
+- Numerical simulation using ODE45.
+- Analysis of gravitational effects.
+- Aerodynamic drag modeling.
+- Wind influence on trajectory.
+- Thrust and launch-angle effects.
+- Trajectory visualization and animation.
+- Horizontal and vertical velocity analysis.
+
+## Tools
+- MATLAB
+- Numerical Methods
+- Differential Equations
+- Classical Mechanics
+
+## Author
+Ali Moradi-Feli
